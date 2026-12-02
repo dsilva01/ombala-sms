@@ -5,7 +5,7 @@
 [![GitHub Tests Action Status](https://img.shields.io/github/actions/workflow/status/dsilva01/ombala-sms/run-tests.yml?style=flat-square)](https://github.com/dsilva01/ombala-sms/actions/workflows/run-tests.yml)
 [![Software License](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square)](LICENSE.md)
 
-This package makes it easy to send notifications using [Ombala](https://www.useombala.ao/) with Laravel and 9.x and 10.x.
+This package makes it easy to send notifications using [Ombala](https://www.useombala.ao/) with Laravel 10.x, 11.x, 12.x and 13.x (PHP 8.1+).
 
 ## Contents
 
